@@ -1,0 +1,49 @@
+# ==========================================
+# Full-Stack Monorepo .gitignore
+# ==========================================
+
+# 1. Node Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# 2. Python Backend
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+.pytest_cache/
+
+# 3. Environment Variables & Secrets (CRITICAL)
+.env
+.env.*
+*.env
+
+# 4. Production Build Output
+build/
+dist/
+
+# 5. Local Storage / Uploads
+storage/
+
+# 6. Testing
+coverage/
+
+# 7. Misc & OS Files
+.DS_Store
+Thumbs.db
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# 8. Editor/IDE Specific
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
